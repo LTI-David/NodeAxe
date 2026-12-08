@@ -17,9 +17,15 @@ NodeAxe is a developing ecosystem for people who want to understand and operate 
 
 ## Architecture
 
-A reference deployment uses a HOME Bitcoin Core node and local mining pool, with telemetry forwarded privately to a separate OFFICE dashboard that also monitors local miners. The dashboard is independent of mining services.
+NodeAxe Command Center is a working prototype for monitoring miners at one or more sites. It can run on a separate monitoring computer. Hosting it on the NodeAxe Sovereign Node & Home Server is planned. Bitcoin Core and mining services operate independently of the dashboard.
 
 See [Architecture](docs/ARCHITECTURE.md) and [Roadmap](docs/ROADMAP.md).
+
+## Reading a miner's last report
+
+![Example data for Miner A. At 10:00 it reports 1.20 TH/s. At 10:10 its last report still says 1.20 TH/s, and its current hashrate is unknown.](docs/images/command-center-example.png)
+
+At 10:00, fictional Miner A reports **1.20 TH/s** (trillion hashes per second). By 10:10, ten minutes have passed without another reading. The last report still tells you what the miner was doing at 10:00. Its current speed and whether it is still mining are unknown.
 
 ## Getting started
 
